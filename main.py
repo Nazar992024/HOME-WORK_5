@@ -12,7 +12,7 @@ class Battery:
     def charge(self):
         print(f"Заряд: {self.capacity}%")
 
-# Множинне успадкування
+
 class Player(Music, Battery):
     def __init__(self, genre, capacity, name):
         Music.__init__(self, genre)
@@ -24,6 +24,6 @@ class Player(Music, Battery):
         self.play()
         self.charge()
 
-# Створюємо об'єкт
+
 my_mp3 = Player("Rock", 100, "Sony")
 my_mp3.start()
